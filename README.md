@@ -1,0 +1,1 @@
+Teks pertama kali dibuat sebelum diubah
